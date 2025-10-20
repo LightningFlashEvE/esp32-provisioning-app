@@ -1,0 +1,14 @@
+# 推送代码到 GitHub 的命令
+
+# 1. 添加远程仓库（已完成）
+git remote add origin https://github.com/LightningFlashEvE/esp32-provisioning-app.git
+
+# 2. 重命名分支为 main（已完成）
+git branch -M main
+
+# 3. 推送代码到 GitHub
+git push -u origin main
+
+# 如果遇到问题，可能需要先拉取：
+# git pull origin main --allow-unrelated-histories
+# git push -u origin main
