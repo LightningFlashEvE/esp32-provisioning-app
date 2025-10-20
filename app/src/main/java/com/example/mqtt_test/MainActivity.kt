@@ -455,7 +455,7 @@ fun MainScreen() {
                     
                     if (esp32Devices.isEmpty()) {
                         Text(
-                            text = "自动扫描设备",
+                            text = "等待扫描设备",
                             style = MaterialTheme.typography.bodySmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant
                         )
